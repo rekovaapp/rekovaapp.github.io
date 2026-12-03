@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- Rekova 图标源文件：薄荷到深青的渐变底，白色放大镜里是一张找回来的照片。坐标就是自适应图标的 108dp 画布，图形在中间 66dp 安全区内 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2EE6B4"/>
+      <stop offset="0.55" stop-color="#0FA897"/>
+      <stop offset="1" stop-color="#086E80"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+  <circle cx="49" cy="49" r="19" fill="#FFFFFF" fill-opacity="0.18"/>
+  <path d="M38,58 L45.5,48.5 L51,55 L54.5,51 L60,58 Z" fill="#FFFFFF"/>
+  <circle cx="55" cy="42.5" r="3.2" fill="#FFFFFF"/>
+  <circle cx="49" cy="49" r="19" fill="none" stroke="#FFFFFF" stroke-width="5.5"/>
+  <path d="M63,63 L74,74" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M73,30 l1.6,3.9 l3.9,1.6 l-3.9,1.6 l-1.6,3.9 l-1.6,-3.9 l-3.9,-1.6 l3.9,-1.6 z" fill="#FFFFFF"/>
+</svg>
